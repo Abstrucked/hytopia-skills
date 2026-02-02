@@ -18,31 +18,29 @@ AI coding skills for the HYTOPIA SDK to help developers build multiplayer voxel 
 ### Using the Skills CLI
 
 ```bash
-# Install all skills
-npx skills add your-username/hytopia-skills@hytopia-entities
-npx skills add your-username/hytopia-skills@hytopia-world
-npx skills add your-username/hytopia-skills@hytopia-events
-npx skills add your-username/hytopia-skills@hytopia-physics
-npx skills add your-username/hytopia-skills@hytopia-multiplayer
-npx skills add your-username/hytopia-skills@hytopia-assets
-```
+# Install all skills at once
+npx skills add Abstrucked/hytopia-skills --skill='*'
 
-Or install globally:
+# Or install globally
+npx skills add Abstrucked/hytopia-skills --skill='*' -g
 
-```bash
-npx skills add your-username/hytopia-skills@hytopia-entities -g
+# Install individual skills
+npx skills add Abstrucked/hytopia-skills --skill='hytopia-entities'
+npx skills add Abstrucked/hytopia-skills --skill='hytopia-world'
 ```
 
 ### Manual Installation
 
-Copy individual skill directories to your opencode skills folder:
+Copy skill directories to your opencode skills folder:
 
 ```bash
 # For opencode
-cp -r hytopia-entities ~/.zencoder/skills/
+cp -r skills/hytopia-entities ~/.zencoder/skills/
+cp -r skills/hytopia-world ~/.zencoder/skills/
+# ... etc
 
 # For Cursor (if supported)
-cp -r hytopia-entities ~/.cursor/skills/
+cp -r skills/hytopia-entities ~/.cursor/skills/
 ```
 
 ## Usage
