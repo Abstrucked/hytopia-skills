@@ -7,6 +7,8 @@ description: Helps implement physics and collision in HYTOPIA SDK games. Use whe
 
 This skill helps you implement physics and collision in HYTOPIA SDK games.
 
+**Documentation:** https://dev.hytopia.com/sdk-guides/physics
+
 ## When to Use This Skill
 
 Use this skill when the user:

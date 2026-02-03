@@ -7,6 +7,8 @@ description: Helps implement multiplayer features in HYTOPIA SDK games. Use when
 
 This skill helps you implement multiplayer features in HYTOPIA SDK games.
 
+**Documentation:** https://dev.hytopia.com/sdk-guides/multiplayer
+
 ## When to Use This Skill
 
 Use this skill when the user:

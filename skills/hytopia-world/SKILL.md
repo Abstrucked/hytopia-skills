@@ -7,6 +7,8 @@ description: Helps build and manage worlds in HYTOPIA SDK. Use when users need t
 
 This skill helps you build and manage worlds in HYTOPIA SDK games.
 
+**Documentation:** https://dev.hytopia.com/sdk-guides/world
+
 ## When to Use This Skill
 
 Use this skill when the user:

@@ -7,6 +7,8 @@ description: Helps handle events and input in HYTOPIA SDK games. Use when users 
 
 This skill helps you handle events and input in HYTOPIA SDK games.
 
+**Documentation:** https://dev.hytopia.com/sdk-guides/events
+
 ## When to Use This Skill
 
 Use this skill when the user:

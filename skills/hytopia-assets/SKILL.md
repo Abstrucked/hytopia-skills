@@ -7,6 +7,8 @@ description: Helps manage assets in HYTOPIA SDK games. Use when users need to lo
 
 This skill helps you manage assets and UI in HYTOPIA SDK games.
 
+**Documentation:** https://dev.hytopia.com/sdk-guides/assets
+
 ## When to Use This Skill
 
 Use this skill when the user:

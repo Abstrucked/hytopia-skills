@@ -7,6 +7,8 @@ description: Helps create and manage entities in HYTOPIA SDK games. Use when use
 
 This skill helps you create and manage entities in HYTOPIA SDK games.
 
+**Documentation:** https://dev.hytopia.com/sdk-guides/entities
+
 ## When to Use This Skill
 
 Use this skill when the user:
